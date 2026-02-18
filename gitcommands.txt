@@ -1,0 +1,77 @@
+1. Replace existing remote with GitHub URL
+
+git remote add origin https://github.com/Romanfayas/Hearth-RWA.git
+git remote -v
+
+
+2. Ensure branch name is main
+
+git branch -M main
+
+
+3. Stage the whole project
+
+git add .
+
+4. Commit all staged files
+
+git commit -m "Initial project import"
+
+5. Push to GitHub
+
+git push -u origin main
+
+6. 
+fayas@Fayas-2 CNSL REACT ICO % git add .
+
+fayas@Fayas-2 CNSL REACT ICO % git commit -m "Updated files"
+
+[main cb0695a] Updated files
+ Committer: Fayas <fayas@Fayas-2.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 10 files changed, 212 insertions(+), 306 deletions(-)
+ create mode 100644 public/uploads/site_logo_1764149670231.jpeg
+ create mode 100644 public/uploads/site_logo_1764149675506.jpeg
+ create mode 100644 public/uploads/token_logo_1764149670233.jpeg
+ create mode 100644 public/uploads/token_logo_1764149675507.jpeg
+fayas@Fayas-2 CNSL REACT ICO % git push
+
+fatal: The current branch main has multiple upstream branches, refusing to push.
+fayas@Fayas-2 CNSL REACT ICO % 
+
+
+
+
+if get the error like above do the below steps
+7. Remove all duplicate upstream configs
+
+git config --unset-all branch.main.remote
+git config --unset-all branch.main.merge
+
+8. Set the correct upstream branch
+
+git branch --set-upstream-to=origin/main main
+
+
+9. Push the changes
+
+git push
+
+
+10. After this, future updates only need:
+
+git add .
+git commit -m "message"
+git push
+

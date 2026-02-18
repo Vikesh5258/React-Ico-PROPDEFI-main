@@ -1,0 +1,1151 @@
+// @import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+// * {
+//     margin: 0;
+//     padding: 0;
+//     box-sizing: border-box;
+// }
+
+// body {
+//     // padding: 0px 16px;
+//     background: #040203;
+// }
+
+// .head {
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-between;
+//     position: absolute;
+//     top: 0;
+//     left: 0;
+//     right: 0;
+//     z-index: 1;
+//     padding: 20px 40px;
+
+//     .nav-item {
+//         img {
+//             max-width: 197px;
+//             opacity: 1;
+//         }
+//     }
+
+//     .nav-list {
+//         ul {
+//             display: flex;
+//             align-items: center;
+//             gap: 12px;
+//             list-style-type: none;
+//             margin-bottom: 0;
+//             padding-left: 0;
+
+//             li {
+//                 padding: 10px;
+//                 color: #FFFFFF;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//                 line-height: 100%;
+//                 // background: coral;
+//                 // backdrop-filter: blur(26px)
+//             }
+//         }
+//     }
+
+//     .whitepaper-btn {
+//         button {
+//             border-width: 1px;
+//             gap: 10px;
+//             opacity: 1;
+//             list-style-type: none;
+//             border-radius: 20px;
+//             background: none;
+//             border: 1px solid #FFFFFF;
+//             box-shadow: 2px 4px 11px 0px #FFFFFF40 inset;
+
+
+//             p {
+//                 color: #FFFFFF;
+//                 font-family: "Zen Dots", sans-serif;
+//                 opacity: 1;
+//                 padding: 20px;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//                 line-height: 100%;
+//                 margin-bottom: 0;
+//             }
+//         }
+
+//     }
+
+//     .menubar {
+//         display: none;
+//         font-size: 20px;
+//         color: #FFFFFF;
+//         cursor: pointer;
+//     }
+
+//     @media only screen and (max-width: 992px) {
+//         .menubar {
+//             display: block;
+//         }
+
+//         .nav-list {
+//             display: none;
+//         }
+
+//         .whitepaper-btn {
+//             display: none;
+//         }
+
+//     }
+// }
+
+// .naviteams {
+//     display: none;
+//     position: fixed;
+//     top: 0;
+//     right: 0;
+//     bottom: 0;
+//     left: 0;
+//     background-color: #171717;
+
+//     .head {
+//         padding: 20px 40px;
+//         position: unset;
+
+//         i {
+//             font-size: 28px;
+//             color: white;
+//             cursor: pointer;
+//         }
+//     }
+
+//     .menulist {
+//         text-align: center;
+//         color: white;
+//         font-size: 20px;
+//         font-weight: 600;
+//         padding: 20px 50px;
+
+//         ul {
+
+//             margin-bottom: 0;
+
+//             li {
+//                 font-size: 25px;
+//                 font-family: "Zen Dots", sans-serif;
+//                 list-style-type: none;
+//                 padding-bottom: 20px;
+//             }
+//         }
+
+//         .whitepaper-btn {
+//             button {
+//                 border-width: 1px;
+//                 gap: 10px;
+//                 opacity: 1;
+//                 list-style-type: none;
+//                 border-radius: 20px;
+//                 background: none;
+//                 border: 1px solid #FFFFFF;
+//                 box-shadow: 2px 4px 11px 0px #FFFFFF40 inset;
+
+
+//                 p {
+//                     color: #FFFFFF;
+//                     font-family: "Zen Dots", sans-serif;
+//                     opacity: 1;
+//                     padding: 20px;
+//                     font-weight: 400;
+//                     font-size: 16px;
+//                     line-height: 100%;
+//                     margin-bottom: 0;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// @media only screen and (max-width: 992px) {
+
+//     #check:checked~.naviteams {
+//         display: block !important;
+//         z-index: 2000;
+//     }
+
+//     .menulist {
+//         padding: 20px 20px;
+//     }
+// }
+
+// #check {
+//     display: none;
+// }
+
+// .hero-sec {
+//     background-image: url(../../assets/images/main-img.png);
+//     background-position: top center;
+//     background-repeat: no-repeat;
+//     background-size: cover;
+//     // text-align: center;
+//     color: #FFFFFF;
+//     padding-top: 300px;
+//     padding-bottom: 6rem;
+//     position: relative;
+//     z-index: 1;
+//     &::before {
+//         position: absolute;
+//         content: "";
+//         bottom: 0;
+//         left: 0;
+//         right: 0;
+//         top: auto;
+//         height: 400px;
+//         z-index: -1;
+//         background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #040203 56.25%, #040203 100%);
+//     }
+//     .main-banner-img {
+//         text-align: center;
+
+//         .banner-main-con {
+//             h2 {
+//                 max-width: 821px;
+//                 margin: auto;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 70px;
+//                 line-height: 100%;
+//             }
+
+//             p {
+//                 margin: 30px auto;
+//                 max-width: 475px;
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 20px;
+//                 line-height: 100%;
+//             }
+
+
+//             .banner-btn {
+//                 button {
+//                     border-radius: 20px;
+//                     border-width: 1px;
+//                     padding: 20px;
+//                     gap: 10px;
+//                     opacity: 1;
+//                     background: #FFFFFF1A;
+//                     border: 1px solid #FFFFFF;
+//                     box-shadow: 2px 4px 11px 0px #FFFFFF40 inset;
+
+//                     span {
+//                         color: #FFFFFF;
+//                         font-family: "Zen Dots", sans-serif;
+//                         font-weight: 400;
+//                         font-size: 16px;
+//                         line-height: 100%;
+//                         text-align: center;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 808px) {
+//         & {
+//             min-height: 0;
+//             background-image: none;
+//             padding-top: 180px;
+//             padding-bottom: 40px;
+
+//             .main-banner-img {
+//                 .banner-main-con {
+//                     h2 {
+//                         font-size: 60px;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 696px) {
+//         .main-banner-img {
+//             .banner-main-con {
+//                 h2 {
+//                     font-size: 45px;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+
+// .mission-vision {
+//     padding:  1rem;
+//     .mission-con {
+//         display: flex;
+//         gap: 15px;
+
+//         .mission-sec {
+//             background-image: url(../../assets/images/mission-img.png);
+//             background-position: center;
+//             background-repeat: no-repeat;
+//             background-size: cover;
+//             width: 65%;
+//             box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//             box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+//             border-radius: 20px;
+//             opacity: 1;
+//             padding: 20px 40px;
+//             color: #FFFFFF;
+//             min-height: 340px;
+//             display: flex;
+//             flex-direction: column;
+//             justify-content: center;
+//             @media only screen and (max-width: 1145px) {
+//                 min-height: unset;
+//             }
+//             h5 {
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 28px;
+//                 line-height: 100%;
+//             }
+
+//             p {
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 20px;
+//                 margin-top: 20px;
+//             }
+//         }
+
+
+//         .mission-sec-2 {
+//             background-image: url(../../assets/images/mission-img2.png);
+//             background-position: center;
+//             background-repeat: no-repeat;
+//             background-size: cover;
+//             width: 35%;
+//             border-radius: 20px;
+//             box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//             box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+//             opacity: 1;
+//             padding: 20px 40px;
+//             color: #FFFFFF;
+//             min-height: 340px;
+//             display: flex;
+//             flex-direction: column;
+//             justify-content: center;
+//             @media only screen and (max-width: 1145px) {
+//                 min-height: unset;
+//             }
+//             &:hover {
+//                 color: #53A5A7;
+//                 transition: 0.6s;
+//             }
+
+//             h5 {
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 70px;
+//                 line-height: 100%;
+//             }
+
+//             p {
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 500;
+//                 font-size: 36px;
+//                 margin-top: 20px;
+//             }
+//         }
+//     }
+
+//     .vision-con {
+//         display: flex;
+//         margin-top: 20px;
+//         gap: 15px;
+
+//         .vision-sec {
+//             background-image: url(../../assets/images/vision-img.png);
+//             background-position: center;
+//             background-repeat: no-repeat;
+//             background-size: cover;
+//             width: 35%;
+//             border-radius: 20px;
+//             padding: 20px 40px;
+//             box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//             box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+
+//             img {
+//                 width: 100%;
+//             }
+//         }
+
+//         .vision-sec-2 {
+//             background-image: url(../../assets/images/vision-img-2.png);
+//             background-position: center;
+//             background-repeat: no-repeat;
+//             background-size: cover;
+//             display: flex;
+//             align-items: center;
+//             box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//             box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+//             width: 65%;
+//             border-radius: 20px;
+//             padding: 20px 40px;
+//             color: #FFFFFF;
+
+//             h5 {
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 28px;
+//                 line-height: 100%;
+//             }
+
+//             p {
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 20px;
+//                 margin-top: 20px;
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 1145px) {
+//         .mission-con {
+//             flex-wrap: wrap;
+
+//             .mission-sec {
+//                 width: unset;
+//             }
+
+//             .mission-sec-2 {
+//                 width: 100%;
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 992px) {
+//         .vision-con {
+//             flex-wrap: wrap;
+//             margin-top: 15px;
+
+//             .vision-sec {
+//                 width: unset;
+//             }
+
+//             .vision-sec-2 {
+//                 width: unset;
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width:576px) {
+//         .mission-con {
+//             .mission-sec {
+//                 p {
+//                     font-size: 12px;
+//                 }
+//             }
+
+//             .mission-sec-2 {
+//                 h5 {
+//                     font-size: 50px;
+//                 }
+
+//                 p {
+//                     font-size: 12px;
+//                 }
+//             }
+//         }
+
+//         .vision-con {
+//             .vision-sec {
+//                 p {
+//                     font-size: 12px;
+//                 }
+//             }
+
+//             .vision-sec-2 {
+
+
+//                 p {
+//                     font-size: 12px;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .roadmap-section {
+//     position: relative;
+//     z-index: 1;
+//     &::before {
+//         content: "";
+//         inset: 0;
+//         position: absolute;
+//         width: 500px;
+//         height: 500px;
+//         background: #418485;
+//         margin: auto;
+//         filter: blur(600px);
+//         z-index: -2;
+//         @media screen and (max-width:991px) {
+//             width: 200px;
+//             height: 200px;
+//         }
+//     }
+//     &::after {
+//         content: "";
+//         inset: 0;
+//         position: absolute;
+//         width: 100%;
+//         height: 100%;
+//         z-index: -1;
+//         background-image: url(../../assets/images/step-img.png);
+//         background-position: center;
+//         background-repeat: no-repeat;
+//         background-size: cover;
+//         max-width: 75rem;
+//         margin: auto;
+//     }
+// }
+// .step-sec {
+//     .step-con {
+//         max-width: 80rem;
+//         margin: 0 auto;
+//         h2 {
+//             font-family: "Zen Dots", sans-serif;
+//             font-weight: 400;
+//             font-size: clamp(24px, 8vw, 52px);
+//             line-height: 100%;
+//             background: linear-gradient(95.92deg, #1A3C3D 2.51%, #7AEFF1 47.09%, #1A3C3D 91.67%);
+//             -webkit-background-clip: text;
+//             -webkit-text-fill-color: transparent;
+//             text-align: center;
+//         }
+//     }
+
+//     .step-step-con {
+//         margin-top: 125px !important;
+//         max-width: 85rem !important;
+//         margin: 0 auto;
+
+//         padding: 0 1rem;
+
+
+//         .step-boxes {
+//             max-width: 100%;
+//             padding-top: 45px;
+//             position: relative !important;
+//             &.first-child {
+//                 &::before {
+//                     position: absolute !important;
+//                     content: "";
+//                     top: 72px;
+//                     left: 0;
+//                     width: 100%;
+//                     height: 150px;
+//                     border: 2px solid #fff;
+//                     border-left: none;
+//                     border-bottom: none;
+//                     z-index: -1;
+//                     border-radius: 0 1rem 0 0;
+
+//                 }
+//                 .box-con {
+//                     width: calc(100% - 2rem);
+//                     @media screen and (max-width:768px) {
+//                         width: calc(100% - 1rem);
+//                     }
+//                 }
+//             }
+//             &.second-child {
+//                 margin-top: 165px;
+//                 position: relative;
+//                 &::before {
+//                     position: absolute !important;
+//                     content: "";
+//                     top: -75px;
+//                     left: -2px;
+//                     width: calc(100% + 4px);
+//                     height: 150px;
+//                     border: 2px solid #fff;
+//                     border-top: none;
+//                     z-index: -1;
+//                     border-radius: 0 0rem 1rem 1rem;
+//                 }
+//                 .boxes {
+//                     button {
+//                         margin-left: 1rem;
+//                         @media screen and (max-width:768px) {
+//                             margin-top: 0.5rem;
+//                         }
+//                     }
+//                 }
+//                 .box-con {
+//                     width: calc(100% - 2rem);
+//                     margin: 0 auto;
+//                     margin-top: 2rem !important;
+//                     @media screen and (max-width:768px) {
+//                         width: calc(100% - 1rem);
+//                     }
+//                 }
+//             }
+//             &.third-child {
+//                 &::before {
+//                     position: absolute !important;
+//                     content: "";
+//                     top: 70px;
+//                     left: 0;
+//                     width: 100%;
+//                     height: 150px;
+//                     border: 2px solid #fff;
+//                     border-bottom: none;
+//                     z-index: -1;
+//                     border-radius: 1rem 1rem 0 0;
+
+//                 }
+//                 .boxes {
+//                     button {
+//                         margin-left: 1rem;
+//                         @media screen and (max-width:768px) {
+//                            margin-top: 0.5rem;
+//                         }
+//                     }
+//                 }
+//                 .box-con {
+//                     width: calc(100% - 2rem);
+//                     margin: 0 auto;
+//                     margin-top: 2rem !important;
+//                     @media screen and (max-width:768px) {
+//                         width: calc(100% - 1rem);
+//                     }
+//                 }
+//             }
+//             .boxes {
+//                 display: flex;
+//                 align-items: center;
+
+//                 button {
+//                     padding: 20px;
+//                     border: none;
+//                     border-radius: 20px;
+//                     background: linear-gradient(319.32deg, #7AEFF1 6.08%, #1A3C3D 93.13%);
+
+//                     p {
+//                         font-family: "Zen Dots", sans-serif;
+//                         font-weight: 400;
+//                         color: #FFFFFF;
+//                         font-size: 16px;
+//                     }
+//                 }
+//             }
+
+//             .box-con {
+//                 margin-top: 2rem;
+//                 border-radius: 20px;
+//                 padding: 20px 40px;
+//                 color: #FFFFFF;
+//                 background: #041011;
+//                 box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//                 box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+
+//                 h5 {
+//                     font-family: "Zen Dots", sans-serif;
+//                     font-weight: 400;
+//                     font-size: 28px;
+//                 }
+
+//                 ul {
+//                     margin-top: 2rem;
+
+//                     li {
+//                         font-family: "Rajdhani", sans-serif;
+//                         font-weight: 400;
+//                         font-size: 20px;
+//                     }
+//                 }
+//             }
+
+//         }
+//     }
+
+// }
+
+// .container {
+//     max-width: 80rem;
+//     margin: 0 auto;
+// }
+
+// .token-sec {
+//     padding: 0 1rem;
+
+//     .token-head {
+//         display: flex;
+//         flex-wrap: wrap;
+//         justify-content: space-between;
+//         align-items: center;
+
+//         .token-head-con {
+//             h2 {
+//                 max-width: 634px;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 52px;
+//                 background: linear-gradient(95.92deg, #1A3C3D 2.51%, #7AEFF1 47.09%, #1A3C3D 91.67%);
+//                 -webkit-background-clip: text;
+//                 -webkit-text-fill-color: transparent;
+//             }
+
+//             p {
+//                 margin-top: 15px;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 80px;
+//                 color: #FFFFFF;
+//             }
+//         }
+
+//         .token-head-img {
+
+//             img {
+//                 max-width: 302px;
+//             }
+//         }
+//     }
+
+//     .token-box-con {
+//         display: flex;
+//         flex-wrap: wrap;
+//         justify-content: center;
+//         gap: 10px;
+
+//         .token-box {
+//             background: #041011;
+//             border-radius: 20px;
+//             padding: 20px 30px;
+//             color: #FFFFFF;
+//             box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//             box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+
+
+//             img {
+//                 max-width: 62px;
+//             }
+
+//             h3 {
+//                 max-width: 333px;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 28px;
+//                 margin: 20px 0;
+//             }
+
+//             p {
+//                 max-width: 333px;
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 20px;
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 992px) {
+//         .token-head {
+//             flex-wrap: wrap;
+//             align-items: center;
+//             justify-content: center;
+//             text-align: center;
+
+//             @media only screen and (max-width: 691px) {
+//                 .token-head-con {
+//                     h2 {
+//                         font-size: 30px;
+//                     }
+
+//                     p {
+//                         font-size: 40px;
+//                     }
+
+
+//                     @media only screen and (max-width: 372px) {
+//                         p {
+//                             font-size: 30px;
+//                         }
+//                     }
+//                 }
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 1251px) {
+//         .token-box-con {
+//             .token-box {
+//                 width: 48%;
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 848px) {
+//         .token-box-con {
+//             .token-box {
+//                 width: 100%;
+
+//                 @media only screen and (max-width: 439px) {
+//                     p {
+//                         font-size: 15px;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .tokenomics {
+//     padding: 0 1rem;
+
+//     img {
+//         width: 100%;
+//     }
+// }
+
+
+// .team {
+//     .team-con {
+//         display: flex;
+//         align-items: center;
+//         justify-content: center;
+//         padding: 0 1rem;
+
+//         h3 {
+//             font-family: "Zen Dots", sans-serif;
+//             font-weight: 400;
+//             font-size: clamp(24px, 8vw, 52px);
+//             text-align: center;
+//             background: linear-gradient(95.92deg, #1A3C3D 2.51%, #7AEFF1 47.09%, #1A3C3D 91.67%);
+//             -webkit-background-clip: text;
+//             -webkit-text-fill-color: transparent;
+//         }
+//     }
+
+
+
+
+//     .team-img-con {
+//         padding: 20px 1rem;
+//         position: relative;
+
+//         img {
+//             width: 100%;
+//         }
+
+//     }
+
+// }
+
+
+// .question-sec {
+//     display: flex;
+//     flex-wrap: wrap;
+//     align-items: center;
+//     justify-content: space-between;
+//     padding: 50px 1rem;
+
+//     .question-con {
+//         color: #FFFFFF;
+
+//         h2 {
+//             max-width: 564px;
+//             font-family: "Zen Dots", sans-serif;
+//             font-weight: 400;
+//             font-size: 80px;
+//         }
+
+//         p {
+//             max-width: 488px;
+//             margin-top: 30px;
+//             font-family: "Rajdhani", sans-serif;
+//             font-weight: 500;
+//             font-size: 20px;
+//         }
+
+
+//     }
+
+//     .question-boxes {
+//         .question-con-icons {
+//             display: flex;
+//             color: #FFFFFF;
+//             border-radius: 20px;
+//             padding: 20px 40px;
+//             box-shadow: 0px 0px 10px 0px #65C8CA4D inset;
+//             // box-shadow: 0px 0px 6px 0px #65C8CA4D inset;
+//             background: #041011;
+//             justify-content: space-between;
+
+//             h5 {
+//                 max-width: 523px;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 20px;
+//             }
+
+//             p {
+//                 max-width: 523px;
+//                 margin-top: 10px;
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//             }
+//         }
+//     }
+
+//     @media only screen and (max-width: 1227px) {
+//         & {
+//             justify-content: center;
+
+//             .question-con {
+//                 text-align: center;
+
+//                 h2 {
+//                     max-width: unset;
+//                     font-size: 60px;
+//                 }
+
+//                 p {
+//                     margin: 30px auto;
+//                     max-width: 475px;
+//                     font-size: 15px;
+//                 }
+//             }
+
+
+//             .question-boxes {
+//                 width: 100%;
+//                 max-width: 700px;
+//                 .question-con-icons {
+//                     justify-content: space-between;
+//                 }
+//             }
+
+//             @media only screen and (max-width: 576px) {
+//                 .question-con {
+//                     h2 {
+//                         max-width: unset;
+//                         font-size: 40px;
+//                     }
+
+//                     p {
+//                         margin: 30px auto;
+//                         max-width: 475px;
+//                         font-size: 12px;
+//                     }
+//                 }
+
+//                 .question-boxes {
+//                     width: 100%;
+
+//                     .question-con-icons {
+//                         justify-content: space-between;
+
+
+//                         h5 {
+//                             font-size: 12px;
+//                         }
+
+//                         p {
+//                             font-size: 10px;
+//                         }
+
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .footer {
+//     padding: 50px 1rem;
+//     color: white;
+
+//     .footer-sec {
+//         display: flex;
+//         justify-content: space-between;
+
+//         .footer-con {
+//             text-align: center;
+//             // max-width: 127px;
+
+//             h6 {
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//             }
+
+//             p {
+//                 max-width: 127px;
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//                 margin-top: 15px;
+//             }
+//         }
+
+//         .footer-con-2 {
+
+//             text-align: center;
+
+//             h6 {
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//             }
+
+//             p {
+//                 max-width: 165px;
+//                 font-family: "Rajdhani", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//                 margin: 15px auto;
+//             }
+
+//             .footer-img {
+
+//                 display: flex;
+//                 justify-content: center;
+//                 gap: 20px;
+
+//                 .footer-icon {
+//                     border-radius: 10px;
+//                     padding: 15px;
+//                     background: #102A2A;
+//                 }
+//             }
+//         }
+
+//         .footer-con-3 {
+
+
+//             h6 {
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//             }
+
+//             p {
+//                 max-width: 141px;
+//                 font-family: "Zen Dots", sans-serif;
+//                 font-weight: 400;
+//                 font-size: 16px;
+//                 color: #FFFFFF80;
+//                 margin-top: 15px;
+//             }
+//         }
+
+//         @media only screen and (max-width: 800px) {
+//             & {
+//                 flex-direction: column;
+
+//                 .footer-con {
+//                     h6 {
+//                         font-size: 25px;
+//                     }
+
+//                     p {
+//                         max-width: unset;
+//                         margin: 20px auto;
+//                         font-size: 18px;
+//                     }
+//                 }
+
+//                 .footer-con-2 {
+//                     margin: 20px 0;
+
+//                     h6 {
+//                         font-size: 25px;
+//                     }
+
+//                     p {
+//                         font-size: 18px;
+//                     }
+//                 }
+
+//                 .footer-con-3 {
+//                     text-align: center;
+
+//                     h6 {
+//                         font-size: 25px;
+//                     }
+
+//                     p {
+//                         max-width: unset;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+
+
+// }
+
+// .footer-last {
+//     padding: 50px 1rem;
+
+//     .footer-para {
+//         text-align: center;
+
+//         p {
+//             font-family: "Zen Dots", sans-serif;
+//             font-weight: 400;
+//             font-size: 16px;
+//             color: #FFFFFF80;
+//         }
+
+//         h6 {
+//             margin-top: 50px;
+//             font-family: "Zen Dots", sans-serif;
+//             font-weight: 400;
+//             font-size: 190px;
+//             color: #FFFFFF;
+//         }
+//     }
+
+//     @media only screen and (max-width: 1227px) {
+//         .footer-para {
+//             h6 {
+//                 font-size: 130px;
+//             }
+//         }
+
+//         @media only screen and (max-width: 960px) {
+//             .footer-para {
+//                 h6 {
+//                     font-size: 70px;
+//                 }
+//             }
+//         }
+
+//         @media only screen and (max-width: 470px){
+//             .footer-para{
+//                 p{
+//                     font-size: 8px;
+//                 }
+
+//                 h6{
+//                     font-size: 40px;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// .section-padding {
+//     padding: 5rem 0;
+// }
+
+// .footer-padding {
+//     padding-bottom: 3rem !important;
+// }

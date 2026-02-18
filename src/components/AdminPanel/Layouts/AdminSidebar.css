@@ -1,0 +1,17 @@
+/* Override NavLink default blue color in Admin Sidebar */
+.admin-sidebar a {
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+.admin-sidebar a:hover {
+    color: #ffffff !important;
+}
+
+.admin-sidebar a.active {
+    color: #ffffff !important;
+}
+
+.admin-sidebar a span {
+    color: inherit !important;
+}
